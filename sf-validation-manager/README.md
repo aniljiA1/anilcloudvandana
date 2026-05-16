@@ -6,6 +6,12 @@ A full-stack React + Node.js web application that connects to your Salesforce De
 
 ---
 
+---
+## Deploy:
+Live: https://anilcloudvandana.vercel.app
+
+---
+
 ## 📸 Features
 
 | Feature | Description |
@@ -62,7 +68,7 @@ A full-stack React + Node.js web application that connects to your Salesforce De
    - **API Name**: `SF_Validator_Manager`
    - **Contact Email**: your email
 3. Check **Enable OAuth Settings**
-4. **Callback URL**: `http://localhost:5000/auth/callback`
+4. **Callback URL**: `http://localhost:5000/auth/callback` || `https://anilcloudvandana.vercel.app/auth/callback`
 5. **OAuth Scopes**: Add:
    - `Full access (full)`
    - `Perform requests at any time (refresh_token)`
@@ -82,9 +88,9 @@ Edit `.env`:
 ```env
 SF_CLIENT_ID=<your_consumer_key>
 SF_CLIENT_SECRET=<your_consumer_secret>
-SF_REDIRECT_URI=http://localhost:5000/auth/callback
+SF_REDIRECT_URI=http://localhost:5000/auth/callback || https://anilcloudvandana.vercel.app/auth/callback
 SESSION_SECRET=any_random_long_string
-FRONTEND_URL=http://localhost:3000
+FRONTEND_URL=http://localhost:3000 || https://anilcloudvandana.vercel.app
 PORT=5000
 ```
 
@@ -103,7 +109,7 @@ npm run dev:backend
 npm run dev:frontend
 ```
 
-Open [http://localhost:3000](http://localhost:3000)
+Open http://localhost:3000 or https://anilcloudvandana.vercel.app
 
 ---
 
@@ -138,18 +144,11 @@ sf-validation-manager/
 
 ## 🌐 Deploying Online
 
-### Backend — Railway / Render
-1. Push code to GitHub
-2. Connect repo to [Railway](https://railway.app) or [Render](https://render.com)
-3. Set environment variables from `.env`
-4. Update `SF_REDIRECT_URI` to your deployed backend URL
-5. Update `FRONTEND_URL` to your deployed frontend URL
+### Backend —  Render
+Deploy: https://anilcloudvandana.onrender.com/health
 
 ### Frontend — Vercel
-1. Push `frontend/` folder to GitHub
-2. Import in [Vercel](https://vercel.com)
-3. Set `REACT_APP_API_URL=https://your-backend-url.railway.app`
-4. Build command: `npm run build`, Output: `build`
+Deoloy: https://anilcloudvandana.vercel.app
 
 ### Update Salesforce Connected App
 After deploying, add your production callback URL:
@@ -182,13 +181,10 @@ https://your-backend.railway.app/auth/callback
 
 ---
 
-## 📬 Submission
+## Author
+**Anil Kumar**
 
-Send the following to **careers@cloudvandana.com**:
-1. GitHub repository link
-2. Deployed application URL
-3. Updated resume
 
 ---
 
-*Built for CloudVandana ASE Assignment #1*
+
